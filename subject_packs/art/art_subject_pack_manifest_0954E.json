@@ -1,0 +1,24 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "stage_type": "art_subject_pack_inactive_apply_only",
+  "previous_stage": "0954D_ART_SUBJECT_PACK_EXTRACTION_CONTRACT",
+  "previous_status": "ART_SUBJECT_PACK_EXTRACTION_CONTRACT_PASS",
+  "subject_pack": "art",
+  "inactive_apply": true,
+  "subject_pack_runtime_imported": false,
+  "files": [
+    "subject_packs/art/curriculum_profile/art_curriculum_profile_0954E.json",
+    "subject_packs/art/lesson_templates/art_lesson_design_template_0954E.json",
+    "subject_packs/art/prompts/art_prompt_pack_0954E.md",
+    "subject_packs/art/prompts/art_prompt_pack_0954E.json",
+    "subject_packs/art/rubrics/art_rubric_schema_0954E.json",
+    "subject_packs/art/tool_bindings/art_tool_bindings_0954E.json",
+    "subject_packs/art/render_templates/art_render_templates_0954E.json",
+    "subject_packs/art/output_templates/art_output_templates_0954E.json",
+    "subject_packs/art/knowledge_pack/art_knowledge_pack_index_0954E.json",
+    "subject_packs/art/topic_contexts/qinglv_china_color_topic_context_0954E.json"
+  ],
+  "legacy_0952f_files_moved": false,
+  "legacy_0952g_files_moved": false,
+  "legacy_card_block_used_only_for_compatibility": true
+}

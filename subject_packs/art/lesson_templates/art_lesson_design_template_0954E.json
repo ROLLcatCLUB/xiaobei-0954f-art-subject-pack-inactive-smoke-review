@@ -1,0 +1,34 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_lesson_templates",
+  "template_id": "art_lesson_design_template_0954E",
+  "inactive_apply": true,
+  "runtime_connected": false,
+  "lesson_design_sections": [
+    "topic_context",
+    "student_baseline",
+    "learning_objectives",
+    "key_difficult_points",
+    "materials_and_tools",
+    "classroom_flow",
+    "teacher_questions",
+    "student_activities",
+    "process_evaluation",
+    "display_and_reflection"
+  ],
+  "art_specific_slots": {
+    "textbook_context": "苏少版教材语境",
+    "topic_context": "青绿中国色",
+    "visual_method": "长卷取景",
+    "color_materials": ["石青", "石绿", "藤黄", "赭石"],
+    "rubric_dimensions": ["构图", "色彩", "材料", "技法", "创意"]
+  },
+  "render_block_targets": [
+    "heading_block",
+    "paragraph_block",
+    "field_group_block",
+    "table_block",
+    "evidence_block",
+    "review_gate_block"
+  ]
+}

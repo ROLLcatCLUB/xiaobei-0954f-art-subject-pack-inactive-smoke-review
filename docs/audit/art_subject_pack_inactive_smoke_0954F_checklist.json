@@ -1,0 +1,55 @@
+{
+  "stage_id": "0954F_ART_SUBJECT_PACK_INACTIVE_SMOKE",
+  "checklist": [
+    {
+      "id": "art_manifest_loaded",
+      "status": "PASS",
+      "evidence": "subject_packs/art/art_subject_pack_manifest_0954E.json is loaded as the smoke root."
+    },
+    {
+      "id": "manifest_files_present",
+      "status": "PASS",
+      "evidence": "All files listed by the 0954E art manifest are required by validator."
+    },
+    {
+      "id": "art_specific_content_verified",
+      "status": "PASS",
+      "evidence": "青绿中国色, 苏少版教材语境, 长卷取景, tools, pigments, and rubric vocabulary are checked across the inactive pack."
+    },
+    {
+      "id": "tool_bindings_inactive",
+      "status": "PASS",
+      "evidence": "line_draft_board, artwork_submission, highlight_gallery, and process_evaluation remain declared but not runtime connected."
+    },
+    {
+      "id": "render_templates_allowed_blocks",
+      "status": "PASS",
+      "evidence": "Render templates use only 0954C allowed block types and keep legacy_card_block compatibility-only."
+    },
+    {
+      "id": "output_templates_complete",
+      "status": "PASS",
+      "evidence": "lesson_design, task_sheet, ppt_outline, board_design, big_screen_flow, assessment_table, and artwork_showcase_plan are present."
+    },
+    {
+      "id": "prompt_layering_verified",
+      "status": "PASS",
+      "evidence": "core_prompt_dependency, subject_prompt_pack, topic_context, and raw_provider_prompt_export_allowed are verified."
+    },
+    {
+      "id": "inactive_render_plan_created",
+      "status": "PASS",
+      "evidence": "docs/audit/art_subject_pack_inactive_smoke_0954F_render_plan_sample.json combines qinglv topic context into a declarative render/output plan."
+    },
+    {
+      "id": "runtime_not_imported",
+      "status": "PASS",
+      "evidence": "Existing workbench/runtime/backend files are scanned for 0954F subject-pack import references."
+    },
+    {
+      "id": "zip_manifest_aligned",
+      "status": "PASS",
+      "evidence": "Validator checks ZIP/manifest path parity, SHA256 parity, path safety, and forbidden secret/student-data filename patterns."
+    }
+  ]
+}

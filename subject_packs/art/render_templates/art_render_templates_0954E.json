@@ -1,0 +1,39 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_render_templates",
+  "inactive_apply": true,
+  "runtime_connected": false,
+  "uses_render_block_contract": "0954C_RENDER_BLOCK_REGISTRY_CONTRACT_OR_APPLY",
+  "allowed_block_types": [
+    "heading_block",
+    "paragraph_block",
+    "table_block",
+    "field_group_block",
+    "evidence_block",
+    "review_gate_block",
+    "candidate_patch_block",
+    "status_summary_block",
+    "legacy_card_block"
+  ],
+  "legacy_card_block_policy": "compatibility_only",
+  "templates": [
+    {
+      "template_id": "art_topic_context_view",
+      "uses": ["heading_block", "paragraph_block", "field_group_block", "evidence_block"]
+    },
+    {
+      "template_id": "art_color_rule_view",
+      "uses": ["heading_block", "table_block", "evidence_block", "review_gate_block"]
+    },
+    {
+      "template_id": "art_legacy_0952f_cards_view",
+      "uses": ["legacy_card_block", "status_summary_block", "review_gate_block"]
+    },
+    {
+      "template_id": "art_candidate_patch_view",
+      "uses": ["candidate_patch_block", "review_gate_block", "paragraph_block"]
+    }
+  ],
+  "raw_html_allowed": false,
+  "script_allowed": false
+}

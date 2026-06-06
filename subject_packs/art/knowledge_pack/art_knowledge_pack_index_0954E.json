@@ -1,0 +1,18 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_knowledge_pack",
+  "inactive_apply": true,
+  "runtime_connected": false,
+  "knowledge_contexts": [
+    {
+      "context_id": "qinglv_china_color",
+      "label": "青绿中国色",
+      "textbook_context": "苏少版教材语境",
+      "color_materials": ["石青", "石绿", "藤黄", "赭石"],
+      "visual_methods": ["长卷取景"],
+      "tools": ["线稿画板", "作品提交", "高光展厅", "过程性评价"]
+    }
+  ],
+  "memory_read": false,
+  "memory_write": false
+}

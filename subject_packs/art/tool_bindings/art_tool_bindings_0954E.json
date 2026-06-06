@@ -1,0 +1,47 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_tool_bindings",
+  "inactive_apply": true,
+  "tool_bindings": [
+    {
+      "tool_id": "line_draft_board",
+      "label": "线稿画板",
+      "binding_declared": true,
+      "runtime_connected": false,
+      "endpoint_created": false,
+      "memory_write": false,
+      "feishu_writeback": false,
+      "formal_export": false
+    },
+    {
+      "tool_id": "artwork_submission",
+      "label": "作品提交",
+      "binding_declared": true,
+      "runtime_connected": false,
+      "endpoint_created": false,
+      "memory_write": false,
+      "feishu_writeback": false,
+      "formal_export": false
+    },
+    {
+      "tool_id": "highlight_gallery",
+      "label": "高光展厅",
+      "binding_declared": true,
+      "runtime_connected": false,
+      "endpoint_created": false,
+      "memory_write": false,
+      "feishu_writeback": false,
+      "formal_export": false
+    },
+    {
+      "tool_id": "process_evaluation",
+      "label": "过程性评价",
+      "binding_declared": true,
+      "runtime_connected": false,
+      "endpoint_created": false,
+      "memory_write": false,
+      "feishu_writeback": false,
+      "formal_export": false
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "stage_id": "0954F_ART_SUBJECT_PACK_INACTIVE_SMOKE",
+  "plan_type": "inactive_render_output_plan_sample",
+  "source_manifest": "subject_packs/art/art_subject_pack_manifest_0954E.json",
+  "source_topic_context": "subject_packs/art/topic_contexts/qinglv_china_color_topic_context_0954E.json",
+  "subject_pack_runtime_imported": false,
+  "runtime_connected": false,
+  "provider_called": false,
+  "endpoint_created": false,
+  "memory_read": false,
+  "memory_write": false,
+  "feishu_writeback": false,
+  "formal_scoring": false,
+  "formal_export": false,
+  "topic_context": {
+    "topic_id": "qinglv_china_color",
+    "label": "青绿中国色",
+    "textbook_context": "苏少版教材语境",
+    "visual_context": {
+      "framing": "长卷取景",
+      "color_materials": ["石青", "石绿", "藤黄", "赭石"],
+      "color_rule": "远淡近浓"
+    },
+    "tool_context": ["线稿画板", "作品提交", "高光展厅", "过程性评价"],
+    "rubric_context": ["构图", "色彩", "材料", "技法", "创意"]
+  },
+  "prompt_layering": {
+    "core_prompt_dependency": "platform_core/conversation_runtime",
+    "subject_prompt_pack": "art",
+    "topic_context": "qinglv_china_color",
+    "teacher_context_allowed": true,
+    "raw_provider_prompt_export_allowed": false
+  },
+  "render_sequence": [
+    {
+      "template_id": "art_topic_context_view",
+      "block_types": ["heading_block", "paragraph_block", "field_group_block", "evidence_block"],
+      "purpose": "Show qinglv topic, textbook context, visual context, and available evidence fields."
+    },
+    {
+      "template_id": "art_color_rule_view",
+      "block_types": ["heading_block", "table_block", "evidence_block", "review_gate_block"],
+      "purpose": "Represent 石青/石绿/藤黄/赭石 and the inactive teacher review gate."
+    },
+    {
+      "template_id": "art_legacy_0952f_cards_view",
+      "block_types": ["legacy_card_block", "status_summary_block", "review_gate_block"],
+      "purpose": "Keep old card material as compatibility-only display material."
+    },
+    {
+      "template_id": "art_candidate_patch_view",
+      "block_types": ["candidate_patch_block", "review_gate_block", "paragraph_block"],
+      "purpose": "Represent candidate patch content as inactive teacher-confirmation material."
+    }
+  ],
+  "tool_binding_smoke": [
+    {
+      "tool_id": "line_draft_board",
+      "binding_declared": true,
+      "runtime_connected": false
+    },
+    {
+      "tool_id": "artwork_submission",
+      "binding_declared": true,
+      "runtime_connected": false
+    },
+    {
+      "tool_id": "highlight_gallery",
+      "binding_declared": true,
+      "runtime_connected": false
+    },
+    {
+      "tool_id": "process_evaluation",
+      "binding_declared": true,
+      "runtime_connected": false
+    }
+  ],
+  "output_plan": [
+    "lesson_design",
+    "task_sheet",
+    "ppt_outline",
+    "board_design",
+    "big_screen_flow",
+    "assessment_table",
+    "artwork_showcase_plan"
+  ],
+  "legacy_card_block_policy": "compatibility_only",
+  "created_by": "0954F inactive smoke validator input"
+}

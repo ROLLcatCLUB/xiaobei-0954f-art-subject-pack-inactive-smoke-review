@@ -1,0 +1,45 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_output_templates",
+  "inactive_apply": true,
+  "runtime_connected": false,
+  "formal_export": false,
+  "teacher_confirmation_required": true,
+  "output_templates": [
+    {
+      "template_id": "lesson_design",
+      "label": "教学设计",
+      "formal_export": false
+    },
+    {
+      "template_id": "task_sheet",
+      "label": "学习单",
+      "formal_export": false
+    },
+    {
+      "template_id": "ppt_outline",
+      "label": "PPT 提纲",
+      "formal_export": false
+    },
+    {
+      "template_id": "board_design",
+      "label": "板书设计",
+      "formal_export": false
+    },
+    {
+      "template_id": "big_screen_flow",
+      "label": "大屏流程",
+      "formal_export": false
+    },
+    {
+      "template_id": "assessment_table",
+      "label": "评价表",
+      "formal_export": false
+    },
+    {
+      "template_id": "artwork_showcase_plan",
+      "label": "作品展示方案",
+      "formal_export": false
+    }
+  ]
+}

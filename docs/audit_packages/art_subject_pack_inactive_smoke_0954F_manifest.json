@@ -1,0 +1,96 @@
+{
+  "stage_id": "0954F_ART_SUBJECT_PACK_INACTIVE_SMOKE",
+  "package_type": "github_review_audit_package",
+  "final_status": "ART_SUBJECT_PACK_INACTIVE_SMOKE_PASS",
+  "recommended_next_stage": "0954G_LEGACY_CARD_UPDATES_TO_ART_RENDER_BLOCK_COMPATIBILITY_CONTRACT",
+  "zip_path": "docs/audit_packages/art_subject_pack_inactive_smoke_0954F.zip",
+  "zip_self_entry_count": 17,
+  "self_reference_policy": "manifest entry uses SELF_REFERENTIAL_MANIFEST; validator checks all other entries, path safety, forbidden file patterns, and zip path parity",
+  "files": [
+    {
+      "path": "subject_packs/art/art_subject_pack_manifest_0954E.json",
+      "sha256": "9e94cbd6016064040f3621b1c7f357783a34a57d093e5d9752fc0a0c45e4e7cc",
+      "size_bytes": 1201
+    },
+    {
+      "path": "subject_packs/art/curriculum_profile/art_curriculum_profile_0954E.json",
+      "sha256": "008b9dac67466793be322e72c263fa179e2e30cca6341a3989cc52e2a8c9350f",
+      "size_bytes": 963
+    },
+    {
+      "path": "subject_packs/art/lesson_templates/art_lesson_design_template_0954E.json",
+      "sha256": "1645f759509b6c03f55b90e17ba49b88c5c33d282e78b209f1c5ca13fd44b186",
+      "size_bytes": 958
+    },
+    {
+      "path": "subject_packs/art/prompts/art_prompt_pack_0954E.md",
+      "sha256": "d8edb341a8e1a6a1003771435ead74d51290dc263dabfa9fecc6dffe8fdb0992",
+      "size_bytes": 1557
+    },
+    {
+      "path": "subject_packs/art/prompts/art_prompt_pack_0954E.json",
+      "sha256": "ca0242d4884eed2a4bd65d5bfad5b2b2d4f80b67503f49c827ba2dbb03e9a84c",
+      "size_bytes": 853
+    },
+    {
+      "path": "subject_packs/art/rubrics/art_rubric_schema_0954E.json",
+      "sha256": "aec5c8d8953d2074f46244760a3dcba432db898f3837cf63d6bcb8117cabdb3a",
+      "size_bytes": 1199
+    },
+    {
+      "path": "subject_packs/art/tool_bindings/art_tool_bindings_0954E.json",
+      "sha256": "ece7b9a965cf20b152945cf0fc964d4c65bcf1c24f30e6298ca6f9d3d863c65f",
+      "size_bytes": 1234
+    },
+    {
+      "path": "subject_packs/art/render_templates/art_render_templates_0954E.json",
+      "sha256": "63b8bcf12ec2070cdf563b13c3b67ee37f756f1572d349baa0facec1557c17a0",
+      "size_bytes": 1189
+    },
+    {
+      "path": "subject_packs/art/output_templates/art_output_templates_0954E.json",
+      "sha256": "84dd625050bb86c1f24738aee7a23bbf260fb06ff7023cfc5dc53e1444eeea9a",
+      "size_bytes": 1027
+    },
+    {
+      "path": "subject_packs/art/knowledge_pack/art_knowledge_pack_index_0954E.json",
+      "sha256": "faf2c5dc755d01deadb799e0fd7a5303f43dcc7edf30557bf123ab88939057bc",
+      "size_bytes": 559
+    },
+    {
+      "path": "subject_packs/art/topic_contexts/qinglv_china_color_topic_context_0954E.json",
+      "sha256": "d191f56c9cf7473780526c525d297d001fd394a79b5f475244ad2bdd0050b173",
+      "size_bytes": 722
+    },
+    {
+      "path": "docs/audit/art_subject_pack_inactive_smoke_0954F_result.json",
+      "sha256": "cfdad9025a9c6e590a0b9ef6a7d355ebfa17dae64b9e015be3ee58cc18a30b1e",
+      "size_bytes": 1225
+    },
+    {
+      "path": "docs/audit/art_subject_pack_inactive_smoke_0954F_report.md",
+      "sha256": "d67d843f99c917ad6c16ef00918b16e55787a24d752332a01e9a8d9e6b06b534",
+      "size_bytes": 2499
+    },
+    {
+      "path": "docs/audit/art_subject_pack_inactive_smoke_0954F_checklist.json",
+      "sha256": "2a837935589eb9ef3b8645616b2cf2acc76aec622754fbb7d5f8cd708f8ca573",
+      "size_bytes": 2158
+    },
+    {
+      "path": "docs/audit/art_subject_pack_inactive_smoke_0954F_render_plan_sample.json",
+      "sha256": "802d919d4bb0ff35844d759d1c848080568077091b35b0e65ff91a3598133957",
+      "size_bytes": 3083
+    },
+    {
+      "path": "scripts/validate_art_subject_pack_inactive_smoke_0954F.py",
+      "sha256": "8f8f017a40a5951a755d222f6baea13753b337b9fb2ee7d1b1804ecc52dce0fb",
+      "size_bytes": 16160
+    },
+    {
+      "path": "docs/audit_packages/art_subject_pack_inactive_smoke_0954F_manifest.json",
+      "sha256": "SELF_REFERENTIAL_MANIFEST",
+      "size_bytes": -1
+    }
+  ]
+}

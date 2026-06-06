@@ -1,0 +1,41 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_rubric_schema",
+  "inactive_apply": true,
+  "runtime_connected": false,
+  "rubric_dimensions": [
+    {
+      "dimension_id": "composition",
+      "label": "构图",
+      "evidence": ["长卷取景", "画面主次", "空间安排"]
+    },
+    {
+      "dimension_id": "color",
+      "label": "色彩",
+      "evidence": ["石青", "石绿", "藤黄", "赭石", "远淡近浓"]
+    },
+    {
+      "dimension_id": "material",
+      "label": "材料",
+      "evidence": ["材料选择", "材料使用安全", "材料表现效果"]
+    },
+    {
+      "dimension_id": "technique",
+      "label": "技法",
+      "evidence": ["设色顺序", "线稿处理", "层次表现"]
+    },
+    {
+      "dimension_id": "creativity",
+      "label": "创意",
+      "evidence": ["主题表达", "个性化处理", "展示说明"]
+    },
+    {
+      "dimension_id": "process_evaluation",
+      "label": "过程性评价",
+      "evidence": ["颜色识别", "设色过程", "作品提交", "互评表达"]
+    }
+  ],
+  "core_rubric_dependency": "platform_core/output_package",
+  "formal_scoring": false,
+  "teacher_confirmation_required": true
+}

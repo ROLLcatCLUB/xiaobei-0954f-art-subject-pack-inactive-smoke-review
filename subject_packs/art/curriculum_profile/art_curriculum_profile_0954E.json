@@ -1,0 +1,37 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_curriculum_profile",
+  "subject_pack": "art",
+  "inactive_apply": true,
+  "runtime_connected": false,
+  "subject_identity": {
+    "subject": "美术",
+    "pack_id": "subject_packs/art",
+    "curriculum_scope": ["造型表现", "设计应用", "欣赏评述", "综合探索"],
+    "textbook_contexts_supported": ["苏少版教材语境"],
+    "topic_contexts_supported": ["qinglv_china_color"]
+  },
+  "art_specific_capabilities": [
+    "青绿中国色",
+    "苏少版教材语境",
+    "长卷取景",
+    "线稿画板",
+    "作品提交",
+    "高光展厅",
+    "过程性评价",
+    "石青",
+    "石绿",
+    "藤黄",
+    "赭石",
+    "构图",
+    "色彩",
+    "材料",
+    "技法",
+    "创意"
+  ],
+  "core_boundary": {
+    "core_prompt_dependency": "platform_core/conversation_runtime",
+    "subject_prompt_pack": "art",
+    "subject_pack_runtime_imported": false
+  }
+}

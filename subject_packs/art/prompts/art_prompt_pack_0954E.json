@@ -1,0 +1,28 @@
+{
+  "stage_id": "0954E_ART_SUBJECT_PACK_INACTIVE_APPLY",
+  "module": "art_prompt_pack",
+  "inactive_apply": true,
+  "core_prompt_dependency": "platform_core/conversation_runtime",
+  "subject_prompt_pack": "art",
+  "topic_context": "qinglv_china_color",
+  "teacher_context_allowed": true,
+  "raw_provider_prompt_export_allowed": false,
+  "runtime_connected": false,
+  "provider_called": false,
+  "memory_write": false,
+  "feishu_writeback": false,
+  "prompt_layers": [
+    "core_conversation_envelope",
+    "art_subject_vocabulary",
+    "qinglv_china_color_topic_context",
+    "teacher_context_constraints"
+  ],
+  "art_prompt_capabilities": [
+    "prior_experience_question",
+    "long_scroll_framing_question",
+    "line_draft_board_question",
+    "artwork_submission_question",
+    "highlight_gallery_question",
+    "process_evaluation_question"
+  ]
+}
